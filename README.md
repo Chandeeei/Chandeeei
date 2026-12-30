@@ -17,8 +17,8 @@
 ## 🎨 About Me
 
 - 🖌️ UI / Product designer with ~10 years of experience, sole designer for our app, website & product iteration
-- 📱 Currently adapting our iOS app for **iPhone Duo** (foldable) & the iOS 27 Liquid Glass design language
-- 🤖 Exploring AI-assisted design workflows — Figma Agent, MCP, multi-agent collaboration
+- 📱 Solo-driving the full redesign of a legacy app into a brand-new version — including **iPhone Duo** foldable adaptation — orchestrating AI tools and agents end to end
+- 🤖 One person, full pipeline: I direct multiple AI agents (research, design system, UI migration, visual QA) via Figma Agent + MCP to ship what used to take a team
 - 🌊 Off work: quiet beaches, sci-fi films (*Blade Runner 2049*, *Dune*, *Arrival*), FPS games, drawing & photo editing
 
 ## 🛠️ What I Do
@@ -26,8 +26,8 @@
 | Area | Focus |
 |---|---|
 | Product Design | Mobile app UI, design systems, Auto Layout components |
-| Visual Design | Icon systems, typography, color tokens |
-| AI Workflow | Prompt-driven design iteration, agent collaboration |
+| Visual Design | Full visual system rebuild — icons, typography, color tokens |
+| AI Workflow | Multi-agent orchestration for end-to-end app redesign & foldable adaptation |
 
 ## 🌱 Currently
 
