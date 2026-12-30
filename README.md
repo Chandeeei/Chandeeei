@@ -10,6 +10,7 @@
 ![iOS Design](https://img.shields.io/badge/iOS_Design-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Material Design](https://img.shields.io/badge/Material_Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
 ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe_Creative_Cloud-DA1F26?style=for-the-badge&logo=adobecreativecloud&logoColor=white)
+![Web Design](https://img.shields.io/badge/Web_Design-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white)
 
 </div>
