@@ -37,6 +37,7 @@
 - 💬 Ask me about Figma, iOS design specs, or design systems
 - 🎧 I also make dark emo AI music: [Chandeeei on Flow Music](https://www.flowmusic.app/Chandeeei)
 - ⚡ Fun fact: INFJ, 187cm, powered by ice water
+- 🥔 Quietly admiring [@poteto](https://github.com/poteto) — my only follow here
 
 ---
 
