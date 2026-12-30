@@ -25,6 +25,7 @@
 - 🤖 One person, full pipeline: I direct multiple AI agents (research, design system, UI migration, visual QA) via Figma Agent + MCP to ship what used to take a team
 - 🌐 Also build websites — previously with Webflow, now independently with AI
 - 🧰 Toolbox: Figma daily; full Adobe suite, music production & video editing
+- 👕 Beyond screens: fashion design (effect drawings through to factory production), packaging & product design, advertising campaigns, and full store/theme design
 - 🌊 Off work: quiet beaches, sci-fi films (*Blade Runner 2049*, *Dune*, *Arrival*), FPS games, drawing & photo editing
 
 ## 🛠️ What I Do
@@ -35,6 +36,9 @@
 | Web Design | Company website design & build, Webflow → AI-native workflow |
 | Visual Design | Full visual system rebuild — icons, typography, color tokens |
 | AI Workflow | Multi-agent orchestration for end-to-end app redesign & foldable adaptation |
+| Fashion Design | Effect drawings to factory-ready production |
+| Packaging & Branding | Product packaging, outer boxes, billboards, full ad campaigns |
+| Store Design | Complete store theme & design-element systems |
 
 ## 🌱 Currently
 
