@@ -16,7 +16,7 @@
 
 ## 🎨 About Me
 
-- 🖌️ UI / Product designer with ~10 years of experience, sole designer for our app, website & product iteration
+- 🖌️ UI / Product designer with ~10 years of experience at an internet healthcare company — sole designer owning all visual direction for our app, website & product iteration
 - 📱 Solo-driving the full redesign of a legacy app into a brand-new version — including **iPhone Duo** foldable adaptation — orchestrating AI tools and agents end to end
 - 🤖 One person, full pipeline: I direct multiple AI agents (research, design system, UI migration, visual QA) via Figma Agent + MCP to ship what used to take a team
 - 🌐 Also build websites — previously with Webflow, now independently with AI
