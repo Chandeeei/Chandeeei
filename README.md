@@ -6,7 +6,7 @@
 
 *Designing interfaces that feel alive.*
 
-![AI Agents](https://img.shields.io/badge/AI_Agents-Gemini_%2F_GPT_%2F_Claude_%2F_Muse-22A4FF?style=for-the-badge&logo=openai&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-Gemini_%2F_GPT_%2F_Claude_%2F_Muse-BFE3FF?style=for-the-badge&labelColor=22A4FF&logo=openai&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![iOS Design](https://img.shields.io/badge/iOS_Design-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Material Design](https://img.shields.io/badge/Material_Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
