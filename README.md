@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Chandeeei/Chandeeei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Chander
 
-Here are some ideas to get you started:
+### UI / Product Designer · Hefei, China
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Designing interfaces that feel alive.*
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS_Design-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Design System](https://img.shields.io/badge/Design_System-7C3AED?style=for-the-badge)
+
+</div>
+
+---
+
+## 🎨 About Me
+
+- 🖌️ UI / Product designer with ~10 years of experience, sole designer for our app, website & product iteration
+- 📱 Currently adapting our iOS app for **iPhone Duo** (foldable) & the iOS 27 Liquid Glass design language
+- 🤖 Exploring AI-assisted design workflows — Figma Agent, MCP, multi-agent collaboration
+- 🌊 Off work: quiet beaches, sci-fi films (*Blade Runner 2049*, *Dune*, *Arrival*), FPS games, drawing & photo editing
+
+## 🛠️ What I Do
+
+| Area | Focus |
+|---|---|
+| Product Design | Mobile app UI, design systems, Auto Layout components |
+| Visual Design | Icon systems, typography, color tokens |
+| AI Workflow | Prompt-driven design iteration, agent collaboration |
+
+## 🌱 Currently
+
+- 🔭 Building a reusable AI design workflow for foldable-screen adaptation
+- 💬 Ask me about Figma, iOS design specs, or design systems
+- ⚡ Fun fact: INFJ, 187cm, powered by ice water
+
+---
+
+<div align="center">
+
+*Less, but better.*
+
+</div>
