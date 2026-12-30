@@ -19,6 +19,7 @@
 - 🖌️ UI / Product designer with ~10 years of experience, sole designer for our app, website & product iteration
 - 📱 Solo-driving the full redesign of a legacy app into a brand-new version — including **iPhone Duo** foldable adaptation — orchestrating AI tools and agents end to end
 - 🤖 One person, full pipeline: I direct multiple AI agents (research, design system, UI migration, visual QA) via Figma Agent + MCP to ship what used to take a team
+- 🌐 Also build websites — previously with Webflow, now independently with AI
 - 🌊 Off work: quiet beaches, sci-fi films (*Blade Runner 2049*, *Dune*, *Arrival*), FPS games, drawing & photo editing
 
 ## 🛠️ What I Do
@@ -26,6 +27,7 @@
 | Area | Focus |
 |---|---|
 | Product Design | Mobile app UI, design systems, Auto Layout components |
+| Web Design | Company website design & build, Webflow → AI-native workflow |
 | Visual Design | Full visual system rebuild — icons, typography, color tokens |
 | AI Workflow | Multi-agent orchestration for end-to-end app redesign & foldable adaptation |
 
