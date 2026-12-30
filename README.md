@@ -33,6 +33,7 @@
 
 - 🔭 Building a reusable AI design workflow for foldable-screen adaptation
 - 💬 Ask me about Figma, iOS design specs, or design systems
+- 🎧 I also make dark emo AI music: [Chandeeei on Flow Music](https://www.flowmusic.app/Chandeeei)
 - ⚡ Fun fact: INFJ, 187cm, powered by ice water
 
 ---
